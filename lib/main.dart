@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'pages/habit_hero_page.dart';
 
 void main() {
-  runApp(const HabitHeroApp());
+  runApp( HabitHeroApp());
 }
 
 class HabitHeroApp extends StatelessWidget {
@@ -17,7 +17,7 @@ class HabitHeroApp extends StatelessWidget {
         useMaterial3: true,
         colorSchemeSeed: Colors.indigo,
       ),
-      home: const HabitHeroPage(),
+      home:  HabitHeroPage(),
     );
   }
 }
